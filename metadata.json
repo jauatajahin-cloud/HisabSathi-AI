@@ -1,0 +1,6 @@
+{
+  "name": "HisabSathi AI",
+  "description": "Autonomous BDT Ledger, NBR-Compliant VDS/TDS Reconciliation, and AI Tax Assistant for Bangladeshi Freelancers and CMSMEs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
